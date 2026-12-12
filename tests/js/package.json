@@ -1,0 +1,8 @@
+{
+  "name": "ojt-dtr-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "jsdom-based JavaScript behaviour tests for the OJT DTR Management System",
+  "scripts": { "test": "node js_tests.js" },
+  "devDependencies": { "jsdom": "^31.0.1" }
+}
