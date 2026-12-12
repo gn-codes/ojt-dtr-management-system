@@ -1,0 +1,29 @@
+# Local configuration (copy config/config.example.php to config/config.php)
+/config/config.php
+.env
+
+# Logs, temporary and OS files
+*.log
+*.tmp
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.sublime-*
+
+# Test tooling
+/tests/js/node_modules/
+/tests/js/package-lock.json
+__pycache__/
+*.pyc
+
+# Local backups and exports
+*.zip
+*.sql.bak
+backup/
